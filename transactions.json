@@ -1,0 +1,35 @@
+[
+    {
+        "id": "9abc03b9",
+        "type": "Income",
+        "category": "Salary",
+        "amount": 25000.0,
+        "description": "December",
+        "date": "2026-12-11"
+    },
+    {
+        "id": "26de0dbd",
+        "type": "Income",
+        "category": "Freelancing",
+        "amount": 5000.0,
+        "description": "December",
+        "date": "2026-12-11"
+    },
+    {
+        "id": "64561bef",
+        "type": "Expense",
+        "category": "Food",
+        "amount": 2000.0,
+        "description": "Grocery Shoping",
+        "date": "2026-12-11"
+    },
+    {
+        "id": "a846e545",
+        "type": "Expense",
+        "category": "Shopping",
+        "amount": 3000.0,
+        "description": "Cloths",
+        "date": "2026-12-11"
+    }
+]
+
